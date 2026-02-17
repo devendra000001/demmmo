@@ -1,1 +1,2 @@
 initial module logic docs
+algo stpes
