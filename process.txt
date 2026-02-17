@@ -1,2 +1,2 @@
 initial module logic docs
-algo stpes
+advanced vals
